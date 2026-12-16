@@ -19,8 +19,10 @@
 │       AI_Tools_List_UseCases_Purpose.pdf
 │       ChatGPT_Agents_Usage_Instructions_Complete_Guide.pdf
 │       Deploy_AI_App_OpenAI_Clarification.pdf
+│       LLM_LargeLanguageModel_Concepts_Guide.pdf
 │       Prompt_Engineering_Types_ByDomain_Complete_Guide.pdf
 │       Python_AI_Modules_UseCases.pdf
+│       SpringBoot_LLM_RAG_VectorDB_PostgreSQL_ToolCalling_Security_DockerCloud_CompleteProject.pdf
 │
 ├───Blockchain
 │       Blockchain_Projects_Use_Cases_And_Resume_Guide.pdf
@@ -268,51 +270,52 @@
 │       13_Java_1.8_Existence_Checks.pdf
 │       14_Java_1.8_Negative_Validation.pdf
 │
-├───Java_Advantages_And_Disadvantages_1_To_26
-│       1.0_Java_Advantages_And_Disadvantages_1_To_26_Part_1.pdf
-│       1.0_Java_Advantages_And_Disadvantages_1_To_26_Part_2.pdf
-│       1.0_Java_Advantages_And_Disadvantages_1_To_26_Part_3.pdf
-│       1.1_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.2_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.3_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.4_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.5_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.6_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.7_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.8_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       1.9_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       10_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       11_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       12_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       13_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       14_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       15_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       16_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       17_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       18_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       19_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       20_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       21_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       22_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       23_Java_Advantages_And_Disadvantages_1_To_26.pdf
-│       24_Java_Advantages_And_Disadvantages_1_To_26_Part_1.pdf
-│       24_Java_Advantages_And_Disadvantages_1_To_26_Part_2.pdf
-│       24_Java_Advantages_And_Disadvantages_1_To_26_Part_3.pdf
-│       25_Java_Advantages_And_Disadvantages_1_To_26_Part_1.pdf
-│       25_Java_Advantages_And_Disadvantages_1_To_26_Part_2.pdf
-│       26_Java_Advantages_And_Disadvantages_1_To_26.pdf
+├───Java_Advantages_And_Disadvantages_1_To_27
+│       1.0_Java_Advantages_And_Disadvantages_1_To_27_Part_1.pdf
+│       1.0_Java_Advantages_And_Disadvantages_1_To_27_Part_2.pdf
+│       1.0_Java_Advantages_And_Disadvantages_1_To_27_Part_3.pdf
+│       1.1_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.2_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.3_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.4_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.5_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.6_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.7_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.8_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       1.9_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       10_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       11_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       12_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       13_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       14_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       15_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       16_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       17_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       18_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       19_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       20_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       21_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       22_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       23_Java_Advantages_And_Disadvantages_1_To_27.pdf
+│       24_Java_Advantages_And_Disadvantages_1_To_27_Part_1.pdf
+│       24_Java_Advantages_And_Disadvantages_1_To_27_Part_2.pdf
+│       24_Java_Advantages_And_Disadvantages_1_To_27_Part_3.pdf
+│       25_Java_Advantages_And_Disadvantages_1_To_27_Part_1.pdf
+│       25_Java_Advantages_And_Disadvantages_1_To_27_Part_2.pdf
+│       26_Java_Advantages_And_Disadvantages_1_To_27.pdf
 │
 ├───Java_Collections
 │       Java_Collections_All_Possible_Conversions_With_Code_Examples.pdf
 │       Java_Collections_Classes_and_Hierarchy_Complete_Guide.pdf
 │       Java_Collections_Framework_Complete_Guide.pdf
 │       Java_Collections_Internal_DS_Interview_Table.pdf
+│       Java_Collection_Iteration_Methods_From_Version_1_To_21_With_Examples.pdf
 │
 ├───Java_Doc
-│       ChatGPT Image Aug 23, 2026, 03_26_20 PM.png
-│       ChatGPT Image Aug 23, 2026, 03_26_25 PM.png
-│       Codex Image Aug 20, 2026, 10_05_47 AM.png
-│       Codex Image Aug 20, 2026, 10_06_00 AM.png
+│       ChatGPT Image Aug 23, 2026, 03_26_20 PM.jpg
+│       ChatGPT Image Aug 23, 2026, 03_26_25 PM.jpg
+│       Codex Image Aug 20, 2026, 10_05_47 AM.jpg
+│       Codex Image Aug 20, 2026, 10_06_00 AM.jpg
 │       Compatible Feature.pdf
 │       Convert_Array_To_All_Java_8_Collections_With_Examples.pdf
 │       DSA_Java_1.8_Interview_Questions_Code.pdf
@@ -424,44 +427,177 @@
 │       Stream Method.pdf
 │       Terminal_Operation_Allowed_Operations_Inside.pdf
 │
-├───Java_Version_Year_Feature_UniqueClassName_Reference
-│       1.0_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_1.pdf
-│       1.0_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_2.pdf
-│       1.0_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_3.pdf
-│       1.1_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.2_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.3_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.4_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.5_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.6_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.7_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.8_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       1.9_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       10_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       11_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       12_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       13_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       14_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       15_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       16_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       17_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       18_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       19_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       20_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       21_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       22_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       23_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
-│       24_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_1.pdf
-│       24_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_2.pdf
-│       25_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_1.pdf
-│       25_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26_Part_2.pdf
-│       26_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_26.pdf
+├───Java_Version_Year_Feature_UniqueClassName_Reference_1_to_27
+│       1.0_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_1.pdf
+│       1.0_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_2.pdf
+│       1.0_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_3.pdf
+│       1.1_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.2_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.3_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.4_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.5_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.6_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.7_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.8_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       1.9_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       10_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       11_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       12_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       13_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       14_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       15_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       16_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       17_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       18_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       19_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       20_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       21_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       22_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       23_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       24_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_1.pdf
+│       24_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_2.pdf
+│       25_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_1.pdf
+│       25_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27_Part_2.pdf
+│       26_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
+│       27_Java_Version_Year_Feature_UniqueClassName_Reference_1_To_27.pdf
 │
-├───Microservices
-│       Microservices_Classes_Methods_DayToDay.pdf
-│       Microservices_DesignPatterns_Deployment_Types_Mapping.pdf
-│       Microservices_DesignPatterns_Master_List.pdf
-│       Microservices_Terminology_Master_Table.pdf
+├───Microservice Design Patterns
+│   │   01_Microservices_DesignPatterns_Decomposition_Service_Design_Patterns.pdf
+│   │   02_Microservices_DesignPatterns_API_Communication_Patterns.pdf
+│   │   03_Microservices_DesignPatterns_Data_Management_Patterns.pdf
+│   │   04_Microservices_DesignPatterns_Resilience_Fault_Tolerance_Patterns.pdf
+│   │   05_Microservices_DesignPatterns_Service_Discovery_Networking_Patterns.pdf
+│   │   06_Microservices_DesignPatterns_Configuration_Deployment_Patterns.pdf
+│   │   07_Microservices_DesignPatterns_Security_Patterns.pdf
+│   │   08_Microservices_DesignPatterns_Observability_Monitoring_Patterns.pdf
+│   │   09_Microservices_DesignPatterns_Integration_Legacy_Patterns.pdf
+│   │   10_Microservices_DesignPatterns_Anti_Patterns_Avoid These.pdf
+│   │   Actually_Which_Design_Patterns_Are_Being_Used_For_Microservice_Coding.pdf
+│   │   Microservices_Classes_Methods_DayToDay.pdf
+│   │   Microservices_DesignPatterns.pdf
+│   │   Microservices_DesignPatterns.xlsx
+│   │   Microservices_DesignPatterns_All.pdf
+│   │   Microservices_DesignPatterns_Deployment_Types_Mapping.pdf
+│   │   Microservices_DesignPatterns_Master_List.pdf
+│   │   Microservices_DesignPatterns_Master_List_1.pdf
+│   │   Microservices_DesignPatterns_Master_List_2.pdf
+│   │   Microservices_Terminology_Master_Table.pdf
+│   │   SoftwareDevelopment_MicroservicesArchitecture_ObjectOrientedDesignPatterns_Complete_Guide.pdf
+│   │   SoftwareDevelopment_MonolithArchitecture_ObjectOrientedDesignPatterns_Complete_Guide.pdf
+│   │   SoftwareDevelopment_vs_ApplicationDevelopment_TechStack_Comparison_Guide.pdf
+│   │
+│   └───Design Patterns Diagram
+│       ├───01_Decomposition & Service Design Patterns
+│       │       01_Business Capability Service Architecture Infographic.png
+│       │       02_Decompose by Subdomain_ DDD Architecture Infographic.png
+│       │       03_Single Responsibility Service Infographic.png
+│       │       04_Self-Contained Service Pattern Infographic.png
+│       │       05_Database per Service Architecture Infographic.png
+│       │       06_Shared Database Anti-Pattern Infographic.png
+│       │       07_Stateless Service Architecture Cheat Sheet.png
+│       │       08_Service Instance per Container Infographic.png
+│       │
+│       ├───02_API & Communication Patterns
+│       │       01_API Gateway Pattern Infographic.png
+│       │       02_Backend for Frontend Architecture Infographic.png
+│       │       03_Aggregator Pattern_ Microservices Infographic.png
+│       │       04_Fan-Out Pattern Travel Infographic.png
+│       │       05_Chained Service Calls Infographic.png
+│       │       06_Asynchronous Messaging Pattern Infographic.png
+│       │       07_Publish–Subscribe Pattern Infographic.png
+│       │       08_Request–Reply Pattern Infographic.png
+│       │       09_Message Broker Architecture Infographic.png
+│       │
+│       ├───03_Data Management Patterns
+│       │       01_Database per Service Infographic.png
+│       │       02_Saga Pattern_ Microservices Transaction Cheat Sheet.png
+│       │       03_Saga Choreography Pattern Infographic.png
+│       │       04_Saga Orchestration Pattern Infographic.png
+│       │       05_Event Sourcing Infographic Poster.png
+│       │       06_CQRS Architecture Infographic.png
+│       │       07_API Composition Architecture Infographic.png
+│       │       08_Materialized View Pattern Architecture Cheat-Sheet.png
+│       │       09_Two-Phase Commit Anti-Pattern Cheat Sheet.png
+│       │
+│       ├───04_ Resilience & Fault Tolerance Patterns
+│       │       01_Circuit Breaker Pattern Infographic.png
+│       │       02_Retry Pattern_ Reliability at a Glance.png
+│       │       03_Timeout Pattern_ Technical Infographic.png
+│       │       04_Bulkhead Pattern Infographic Cheat Sheet.png
+│       │       05_Fallback Pattern_ Resilient Service Design.png
+│       │       06_Rate Limiting Pattern Infographic.png
+│       │       07_Throttling Pattern_ Traffic Control Infographic.png
+│       │       08_Fail-Fast Pattern Technical Cheat Sheet.png
+│       │       09_Graceful Degradation Pattern Infographic.png
+│       │
+│       ├───05_Service Discovery & Networking Patterns
+│       │       01_Client-Side Discovery Pattern Infographic.png
+│       │       02_Server-Side Discovery Architecture Infographic.png
+│       │       03_Service Registry Pattern Infographic.png
+│       │       04_DNS-Based Discovery Infographic.png
+│       │       05_Sidecar Pattern_ Architecture, Flowchart and Use Cases.png
+│       │       06_Service Mesh Pattern Infographic.png
+│       │       07_Load Balancer Pattern Infographic.png
+│       │
+│       ├───06_Configuration & Deployment Patterns
+│       │       01_Externalized Configuration Pattern Infographic.png
+│       │       02_Config Server Pattern Infographic.png
+│       │       03_Blue-Green Deployment Cheat Sheet.png
+│       │       04_Canary Deployment Pattern Infographic.png
+│       │       05_Rolling Deployment DevOps Infographic.png
+│       │       06_Feature Toggle Pattern Infographic.png
+│       │       07_Immutable Infrastructure Pattern Infographic.png
+│       │       08_Container per Service Architecture Infographic.png
+│       │
+│       ├───07_Security Patterns
+│       │       01_API Gateway Security Infographic.png
+│       │       02_OAuth2 and JWT Authentication Cheat Sheet-1.png
+│       │       03_Mutual TLS Microservices Security Infographic.png
+│       │       04_Zero Trust Architecture Infographic.png
+│       │       05_Secrets Management Pattern Infographic.png
+│       │       06_Token Relay Pattern Infographic.png
+│       │       07_Identity Provider Pattern Architecture Infographic.png
+│       │
+│       ├───08_Observability & Monitoring Patterns
+│       │       01_Centralized Logging Architecture Infographic.png
+│       │       02_Distributed Tracing Infographic Guide.png
+│       │       03_Correlation ID Pattern_ End-to-End Traceability.png
+│       │       04_Health Check API Pattern Guide.png
+│       │       05_Metrics Aggregation Architecture Infographic-2.png
+│       │       06_Alerting Pattern Infographic for Failure Notifications.png
+│       │       07_Log Aggregator ELK_EFK Infographic.png
+│       │
+│       ├───09_Integration & Legacy Patterns
+│       │       01_Strangler Fig Migration Infographic.png
+│       │       02_Anti-Corruption Layer Architecture Cheat Sheet.png
+│       │       03_Adapter Pattern_ Interface Compatibility Guide-1.png
+│       │       04_Façade Pattern Technical Cheat Sheet.png
+│       │       05_Sidecar Adapter Pattern Infographic.png
+│       │       06_Legacy Gateway Pattern Infographic.png
+│       │
+│       └───10_Anti-Patterns (Avoid These)
+│               01_Distributed Monolith Architecture Infographic.png
+│               02_Chatty Services Pattern Infographic.png
+│               03_Shared Database Pattern Infographic.png
+│               04_Hard-Coded Configuration Anti-Pattern Infographic.png
+│               05_God Service Anti-Pattern Infographic.png
+│               06_Synchronous Everything_ Poor Resilience.png
+│
+├───Project_Description
+│       Calypso_ SME_Role.pdf
+│       Calypso_All_Architecture.pdf
+│       Calypso_Architecture.pdf
+│       Calypso_Java_and_Spring_Design_Patterns.pdf
+│       Calypso_Products.pdf
+│       Complete_Calypso_Java_Developer_Interview_Questions.pdf
+│       Complete_Calypso_Java_Developer_Interview_Questions_Answer.pdf
+│       Complete_Nasdaq_Calypso_Version_History_And_Version_Wise_Features.pdf
+│       Synechron_IVR_vs_Genesis_Explanation.pdf
+│       Synechron_IVR_vs_Genesis_Explanation_1.pdf
+│       Synechron_IVR_vs_Genesis_Explanation_2.pdf
+│       Synechron_IVR_vs_Genesis_Explanation_3.pdf
+│       Synechron_IVR_vs_Genesis_Explanation_4.pdf
+│       Volante_VolPay_Legacy_Modernization.pdf
 │
 ├───Spring
 │       OAuth2_JWT_Spring_Security_Comparison.pdf
@@ -477,6 +613,7 @@
 │
 └───Technology
         Agile_SDLC_QA_AWS_DevSecOps_Linux.pdf
+        AI_ContentCreation_Software_Tools_Free_Paid_Learning_Download_Complete_List.pdf
         AI_Cybersecurity_System_ElevatorPitch.pdf
         Algorithms_Java_Python_AI_Master_Table.pdf
         API_Development_Tools_and_Technologies.pdf
@@ -496,13 +633,17 @@
         CyberThreats_Internal_External_AI_Mitigation.pdf
         Databases_100plus_WhenToUse_WhenNot.pdf
         DataStructures_Java_Python_AI_MasterTable.pdf
+        Deepfake_Image_Video_Editing_Local_Laptop_Software_Tools_Download_Guide.pdf
         DigitalOcean_Services_Free_vs_Paid_List.pdf
         Django_CRUD_AI_App_Walkthrough_Project.pdf
         Domain_Validation_Parameters_List.pdf
         Email_Validation_Parameters_List.pdf
+        ForwardDeployedEngineer_Concept_Role_Responsibilities_Technologies_Guide.pdf
         Frontend_UI_Tech_2025_UseCases.pdf
         Govt_IT_Jobs_Requiring_Private_Experience_India.pdf
+        Here is a clean.pdf
         India_Cloud_Roles_Comparison_Salary_Certs.pdf
+        Instagram_AI_ContentCreation_Features_Free_Paid_Learning_Download_Complete_List.pdf
         IT_CareerPath_Experience_Salary_India.pdf
         IT_Career_Opportunities_Master_List.pdf
         IT_Company_Categories_India_Examples_Table.pdf
@@ -528,6 +669,8 @@
         Remote_Machine_Connection_Tools.pdf
         Resume_Keywords_MasterList_IT.pdf
         SOAP_vs_REST_API_Comparison_Industry.pdf
+        SoftwareDevelopment_IDE_Plugin_Integrations_ProgrammingLanguages_Download_Installation_Complete_Guide.pdf
+        SoftwareEngineer_Terminology_Types_Complete_Reference.pdf
         SoftwareProject_ArchitecturalDiagram_Design_StartToEnd_StepByStep_Guide.pdf
         SoftwareProject_ArchitecturalDiagram_Understanding_StepByStep_Guide.pdf
         Software_Development_Diagram_Categories_Complete_Reference.pdf
